@@ -9,7 +9,7 @@
 </head>
 <body>
     <header>
-        <h1>Shifumi</h1>
+        <h1>Shifumi JavaScript</h1>
     </header>
     <main>
         <section id="profile">
@@ -27,7 +27,21 @@
                 <button type="button" id="btn-rules">Règles</button>
             </div>
         </section>
-s
+        <section id="game" hidden>
+            <p>Manche <span id="round">1</span>/10</p>
+            <p>Score : <span id="player-score">0</span> - <span id="ia-score">0</span></p>
+            <p>Toi : <span id="player-choice">?</span></p>
+            <p>Ordi : <span id="ia-choice">?</span></p>
+            <p id="message"></p>
+            <button type="button" id="pierre">Pierre</button>
+            <button type="button" id="feuille">Feuille</button>
+            <button type="button" id="ciseaux">Ciseaux</button>
+        </section>
+        <section id="end" hidden>
+            <h2 id="end-title">Fin de la partie</h2>
+            <p id="final-score"></p>
+            <button type="button" id="replay">Rejouer</button>
+        </section>
     </main>
 </body>
 </html>
