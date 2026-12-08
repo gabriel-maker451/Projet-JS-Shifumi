@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shifumi JS</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header class="header">
+        <h1>Shifumi JavaScript</h1>
+    </header>
+    <main>
+        <section id="profile">
+            <label for="player-name">Pseudo</label>
+            <input type="text" id="player-name" name="player-name" placeholder="Rentre ton pseudo" maxlength="15">        
+            <fieldset>
+                <legend>Choisis ton avatar</legend>
+                <button type="button" class="btn-avatar">Avatar 1</button>
+                <button type="button" class="btn-avatar">Avatar 2</button>
+                <button type="button" class="btn-avatar">Avatar 3</button>
+                <button type="button" class="btn-avatar">Avatar 4</button>
+            </fieldset>
+            <div class="btn">
+                <button type="button" id="btn-start">Commencer</button>
+                <button type="button" id="btn-rules">Règles</button>
+            </div>
+        </section>
+        <section id="game" hidden>
+            <p>Manche <span id="round">1</span>/10</p>
+            <p>Score : <span id="player-score">0</span> - <span id="ia-score">0</span></p>
+            <p>Toi : <span id="player-choice">?</span></p>
+            <p>Ordi : <span id="ia-choice">?</span></p>
+            <p id="message"></p>
+            <button type="button" id="pierre">Pierre</button>
+            <button type="button" id="feuille">Feuille</button>
+            <button type="button" id="ciseaux">Ciseaux</button>
+        </section>
+        <section id="end" hidden>
+            <h2 id="end-title">Fin de la partie</h2>
+            <p id="final-score"></p>
+            <button type="button" id="replay">Rejouer</button>
+        </section>
+    </main>
+    <div id="rules" hidden>
+            <h2>Règles du jeu</h2>
+            <p>Pierre bat Ciseaux, Ciseaux bat Feuille, Feuille bat Pierre. La partie se joue en 10 manches : 1 point par victoire, 0 point pour une défaite ou une égalité.</p>
+            <button type="button" id="close">Fermer</button>
+        </div>
+</body>
+</html>
+
