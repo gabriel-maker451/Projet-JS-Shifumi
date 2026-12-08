@@ -5,8 +5,7 @@
 }
 
 header {
-    padding: 20px;;
-    
+    padding: 20px;
 }
 
 html, body {
@@ -49,7 +48,6 @@ section {
 }
 
 section[hidden],
-
 div[hidden] {
     display: none;
 }
