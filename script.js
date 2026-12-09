@@ -1,40 +1,35 @@
 const btnRules = document.querySelector("#btn-rules");
 
 btnRules.addEventListener("click", function () {
-    rulesModal.hidden = false;
+    boxRules.hidden = false;
 });
-const closeRules = document.querySelector("#close");
-const rulesModal = document.querySelector("#rules");
+const btnClose = document.querySelector("#close");
+const boxRules = document.querySelector("#rules");
 
-closeRules.addEventListener("click", function () {
-    rulesModal.hidden = true;
+btnClose.addEventListener("click", function () {
+    boxRules.hidden = true;
 });
 
 const btnStart = document.querySelector("#btn-start");
-const profileSection = document.querySelector("#profile");
-const gameSection = document.querySelector("#game");
+const boxProfile = document.querySelector("#profile");
+const boxGame = document.querySelector("#game");
 
 btnStart.addEventListener("click", function () {
-    profileSection.hidden = true;
-    gameSection.hidden = false;
+    boxProfile.hidden = true;
+    boxGame.hidden = false;
 });
 
-const avatars = document.querySelectorAll(".btn-avatar");
+const listAvatars = document.querySelectorAll(".btn-avatar");
 let i = 0;
 
-for (; i < avatars.length; i++) {
-    console.log(avatars[i]);
+for (; i < listAvatars.length; i++) {
 }
 
-const coups = document.querySelectorAll("#pierre, #feuille, #ciseaux");
-const playerChoiceSpan = document.querySelector("#player-choice");
+const listMoves = document.querySelectorAll("#pierre, #feuille, #ciseaux");
+const textChoice = document.querySelector("#player-choice");
 
-for (let i = 0; i < coups.length; i++) {
-    coups[i].addEventListener("click", function () {
-        playerChoiceSpan.textContent = coups[i].textContent;
+for (let i = 0; i < listMoves.length; i++) {
+    listMoves[i].addEventListener("click", function () {
+        textChoice.textContent = listMoves[i].textContent;
     });
 }
-
-
-
-
